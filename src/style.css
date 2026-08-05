@@ -173,8 +173,8 @@ section{
 }
 
 .produto{
-    background:var(#FFFAF5);
-    border:1px solid var(#FFFAF5);
+    background:#FFFAF5;
+    border:1px solid #FFFAF5;
     border-radius:10px;
     overflow:hidden;
 }
@@ -240,8 +240,8 @@ img{
 
 form,
 .info{
-    background:var(#FFFAF5);
-    border:1px solid var(#FFFAF5);
+    background:#FFFAF5;
+    border:1px solid #FFFAF5;
     border-radius:10px;
     padding:30px;
 }
